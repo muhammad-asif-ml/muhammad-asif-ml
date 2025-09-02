@@ -58,7 +58,7 @@ I specialize in **LLMs, LangChain, LangGraph, RAG pipelines**, and fine-tuning l
 
 ## 🌐 Connect With Me  
 📧 **Email:** maherasif698@gmail.com  
-💼 **LinkedIn:** https://www.linkedin.com/in/muhammad-asif-ba7b15190/  
+  
 
 ---
 
